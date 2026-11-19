@@ -1,5 +1,7 @@
 # Flash-Brains
 
+[![XERJ Corpus Hub contributor](https://hub.xerj.org/contributors/Zeeynrs/badge.svg)](https://hub.xerj.org/contributors/Zeeynrs)
+
 Webapp belajar berbahasa Indonesia dengan beranda katalog pelajaran. Tersedia **Pemrograman C** (struktur program sampai array dua dimensi), **Pemrograman Python** (print sampai slicing dan list bersarang), dan **Catur** (mengenal papan sampai skakmat satu langkah). Masing-masing memiliki delapan topik, 80 latihan interaktif, dan 40 kartu referensi, dilengkapi XP, target harian, dan streak.
 
 Variasi latihan: pilihan ganda, tebak output, lengkapi kode, susun kode, cari bug, pasangkan konsep, dan teka-teki logika. Catur menambah papan interaktif: pilih petak, pindahkan bidak, pilih promosi, dan temukan mat. Klik bidak lalu tujuannya, atau gunakan tombol panah dan Enter. Jawaban diperiksa otomatis; soal yang salah dikumpulkan untuk diulang di akhir putaran. Tuntaskan sembilan latihan lalu tantangan akhir untuk membuka topik berikutnya.
